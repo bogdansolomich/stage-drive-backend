@@ -70,8 +70,6 @@
 
 ---
 
-# Stage Drive Backend
-
 Бекенд-сервіс платформи для управління автошколами.
 
 Проєкт побудований на NestJS, використовує PostgreSQL як основну базу даних і Prisma ORM. Застосунок пакується в Docker-образ і запускається контейнером. У продакшені база даних працює на окремій віртуальній машині (VM); локально PostgreSQL можна підняти через Docker Compose.
@@ -142,7 +140,7 @@ DOCKER_DATABASE_URL=postgresql://USER:PASSWORD@VM_HOST:5432/stage_drive
 ### 2. Клонування репозиторію
 
 ```bash
-git clone https://github.com/stage-drive/stage-drive-backend.git
+git clone https://github.com/bogdansolomich/stage-drive-backend.git
 cd stage-drive-backend
 ```
 
