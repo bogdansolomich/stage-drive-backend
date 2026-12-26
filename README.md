@@ -2,6 +2,8 @@
 
 **Демо:** [відкрити застосунок](https://stage-drive-frontend-test-910081714151.us-central1.run.app/login)
 
+ **Swagger:** [Swagger API](https://stage-drive-backend-test-910081714151.us-central1.run.app/api/docs)
+
 **Мій репозиторій:** [bogdansolomich/stage-drive-backend](https://github.com/bogdansolomich/stage-drive-backend)
 
 Це форк командного проєкту [stage-drive/stage-drive-backend](https://github.com/stage-drive/stage-drive-backend).
